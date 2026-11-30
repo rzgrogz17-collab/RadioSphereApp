@@ -50,13 +50,13 @@
     "votes": 1496
   },
   {
-    "stationuuid": "960b7dcb-0601-11e8-ae97-52543be04c81",
-    "name": "Radio Ultra",
-    "url": "http://nashe1.hostingradio.ru/ultra-192.mp3",
-    "url_resolved": "http://nashe1.hostingradio.ru/ultra-192.mp3",
-    "favicon": "https://raw.githubusercontent.com/rzgrogz17-collab/radyo-logolari/refs/heads/main/RadioUltra.jpg",
+    "stationuuid": "c1a2b3c4-1003-2579-8ccb-100000000357",
+    "name": "POPFM Русское",
+    "url": "https://stream.popfm-bir.ru:1085/stream",
+    "url_resolved": "https://stream.popfm-bir.ru:1085/stream",
+    "favicon": "https://raw.githubusercontent.com/rzgrogz17-collab/radyo-logolari/refs/heads/main/POPFMRU.png",
     "country": "Russia",
-    "tags": "alternative,alternative rock,rock",
+    "tags": "Russian Music,Pop",
     "votes": 1495
   },
   {
@@ -474,7 +474,7 @@
     "name": "Radio Caprice - Old School Hip-Hop / Rap",
     "url": "http://213.141.131.10:8002/oldschoolhiphop",
     "url_resolved": "http://213.141.131.10:8002/oldschoolhiphop",
-    "favicon": "http://radcap.ru/stylegraf/oldschhiphop.jpg",
+    "favicon": "https://static2.mytuner.mobi/media/tvos_radios/zcwt5jhw8rur.png",
     "country": "Russia",
     "tags": "hip-hop,old school hip-hop,rap",
     "votes": 1453
@@ -494,7 +494,7 @@
     "name": "Radio Caprice - Symponic Metal",
     "url": "http://79.120.77.11:8004/symphometal",
     "url_resolved": "http://79.120.77.11:8004/symphometal",
-    "favicon": "http://radcap.ru/stylegraf/symphonicmetal-c.jpg",
+    "favicon": "https://static2.mytuner.mobi/media/tvos_radios/zcwt5jhw8rur.png",
     "country": "Russia",
     "tags": "metal,symphonic",
     "votes": 1451
@@ -604,7 +604,7 @@
     "name": "Radio Caprice - Baroque",
     "url": "http://79.111.14.76:8000/baroque",
     "url_resolved": "http://79.111.14.76:8000/baroque",
-    "favicon": "http://radcap.ru/stylegraf/baroque2.jpg",
+    "favicon": "https://static2.mytuner.mobi/media/tvos_radios/zcwt5jhw8rur.png",
     "country": "Russia",
     "tags": "classical baroque",
     "votes": 1440
@@ -814,7 +814,7 @@
     "name": "Radio Caprice - Forest Psytrance",
     "url": "http://213.141.131.10:8004/forestpsytrance",
     "url_resolved": "http://213.141.131.10:8004/forestpsytrance",
-    "favicon": "http://radcap.ru/stylegraf/forestpsytrance-c.jpg",
+    "favicon": "https://static2.mytuner.mobi/media/tvos_radios/zcwt5jhw8rur.png",
     "country": "Russia",
     "tags": "caprice,caprice radio,forest psytrance,forestpsytrance,psytrance,radcap",
     "votes": 1419
@@ -1370,16 +1370,6 @@
     "votes": 1364
   },
   {
-    "stationuuid": "c1a2b3c4-1003-2579-8ccb-100000000357",
-    "name": "POPFM Русское",
-    "url": "https://stream.popfm-bir.ru:1085/stream",
-    "url_resolved": "https://stream.popfm-bir.ru:1085/stream",
-    "favicon": "https://raw.githubusercontent.com/rzgrogz17-collab/radyo-logolari/refs/heads/main/POPFMRU.png",
-    "country": "Russia",
-    "tags": "Russian Music,Pop",
-    "votes": 1363
-  },
-  {
     "stationuuid": "c1a2b3c4-1003-4123-8abc-100000003304",
     "name": "Radio Chanson",
     "url": "https://chanson.hostingradio.ru:8041/chanson128.mp3",
@@ -1498,6 +1488,16 @@
     "country": "Russia",
     "tags": "club,dance,dancefloor,house",
     "votes": 1351
+  },
+  {
+    "stationuuid": "960b7dcb-0601-11e8-ae97-52543be04c81",
+    "name": "Radio Ultra",
+    "url": "http://nashe1.hostingradio.ru/ultra-192.mp3",
+    "url_resolved": "http://nashe1.hostingradio.ru/ultra-192.mp3",
+    "favicon": "https://raw.githubusercontent.com/rzgrogz17-collab/radyo-logolari/refs/heads/main/RadioUltra.jpg",
+    "country": "Russia",
+    "tags": "alternative,alternative rock,rock",
+    "votes": 1495
   },
   {
     "stationuuid": "d4fe1403-aed2-5818-8663-dc9a3833b321",
