@@ -161,12 +161,12 @@
   },
   {
     "stationuuid": "70df08a8-d166-4acf-8c09-079b4374e1ba",
-    "name": "BBC RADIO 1 DANCE",
-    "url": "http://151.80.56.90:8090/bbc_radio_one_dance.aac",
-    "url_resolved": "http://151.80.56.90:8090/bbc_radio_one_dance.aac",
-    "favicon": "https://getdigitalradio.com/wp-content/uploads/2025/09/r1dance.jpg",
+    "name": "Capital Dance",
+    "url": "https://media-ssl.musicradio.com/CapitalDance",
+    "url_resolved": "https://media-ssl.musicradio.com/CapitalDance",
+    "favicon": "https://static.mytuner.mobi/media/tvos_radios/991/capital-dance.64c87331.png",
     "country": "United Kingdom",
-    "tags": "bbc,bbc radio 1,bbc radio 1 dance,club dance,dab+,dance",
+    "tags": "Dance / EDM",
     "votes": 1486
   },
   {
@@ -888,5 +888,15 @@
     "country": "United Kingdom",
     "tags": "electronic,indie,indie rock,pop,rock",
     "votes": 1423
+  },
+  {
+    "stationuuid": "11edd1ec-220b-41ff-aaf2-655471d05dfb",
+    "name": "Intamixx 80s 90s Radio UK",
+    "url": "https://radio.intamixx.uk:8443/radio2",
+    "url_resolved": "https://radio.intamixx.uk:8443/radio2",
+    "favicon": "https://www.radio.net/300/intamixx-80s-90s-uk.jpeg",
+    "country": "United Kingdom",
+    "tags": "Dance / EDM,80s,90s",
+    "votes": 1422
   }
 ]
