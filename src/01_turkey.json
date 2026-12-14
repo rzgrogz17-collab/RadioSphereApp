@@ -552,8 +552,8 @@
   {
     "stationuuid": "0013c08a-31e7-48c6-87a9-7f64736e0a39",
     "name": "Metro FM",
-    "url": "http://28503.live.streamtheworld.com:3690/METRO_FMAAC_SC",
-    "url_resolved": "http://28503.live.streamtheworld.com:3690/METRO_FMAAC_SC",
+    "url": "https://25583.live.streamtheworld.com/METRO_FM128AAC.aac",
+    "url_resolved": "https://25583.live.streamtheworld.com/METRO_FM128AAC.aac",
     "favicon": "https://raw.githubusercontent.com/rzgrogz17-collab/radyo-logolari/refs/heads/main/METROFM.png",
     "country": "Turkey",
     "tags": "pop,hit",
@@ -562,8 +562,8 @@
   {
     "stationuuid": "4ead410e-2f33-411b-8a06-df9ff62efa56",
     "name": "Joy Fm",
-    "url": "http://28993.live.streamtheworld.com:3690/JOY_FMAAC_SC",
-    "url_resolved": "http://28993.live.streamtheworld.com:3690/JOY_FMAAC_SC",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_FMAAC.aac",
+    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_FMAAC.aac",
     "favicon": "https://raw.githubusercontent.com/rzgrogz17-collab/radyo-logolari/refs/heads/main/JOYFM.png",
     "country": "Turkey",
     "tags": "international",
@@ -672,8 +672,8 @@
   {
     "stationuuid": "97f3bb39-24a0-461d-b282-b0ccae5a12c4",
     "name": "Slow Türk",
-    "url": "https://radyo.duhnet.tv/ak_dtvh_slowturk",
-    "url_resolved": "https://radyo.duhnet.tv/ak_dtvh_slowturk",
+    "url": "https://stream.radyotvonline.net/hls/play/slowturk.m3u8",
+    "url_resolved": "https://chunks.radyotvonline.net/Media/hls/161/005317722.aac",
     "favicon": "https://raw.githubusercontent.com/rzgrogz17-collab/radyo-logolari/refs/heads/main/SLOWTURKFM.jpg",
     "country": "Turkey",
     "tags": "Slow",
